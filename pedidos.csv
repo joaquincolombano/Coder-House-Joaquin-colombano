@@ -1,0 +1,5 @@
+nro_pedido,cliente,telefono,producto,etapa,fecha_entrega_estimada,problema
+10452,Laura Gómez,5493511111111,Sillón 3 cuerpos,Tapizado,12/12/2026,
+10388,Martín Ruiz,5493512222222,Sofá cama,Armado y control,20/11/2026,Reproceso
+10471,Carla Pereyra,5493513333333,Respaldo sommier 2 plazas,Corte,15/12/2026,Demora de tela
+10490,Sofía Martínez,5493515555555,Colchón 2 plazas,Listo para entrega,03/12/2026,
